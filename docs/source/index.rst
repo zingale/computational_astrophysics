@@ -69,6 +69,7 @@
    monte_carlo/monte_carlo
    monte_carlo/random-number-generators
    monte_carlo/other-distributions
+   monte_carlo/monte-carlo-integration
 
 .. toctree::
    :maxdepth: 3
