@@ -68,6 +68,7 @@
 
    monte_carlo/monte_carlo
    monte_carlo/random-number-generators
+   monte_carlo/other-distributions
 
 .. toctree::
    :maxdepth: 3
